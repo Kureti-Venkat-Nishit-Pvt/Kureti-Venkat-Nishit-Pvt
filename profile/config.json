@@ -1,0 +1,77 @@
+{
+  "username": "Kureti-Venkat-Nishit-Pvt",
+  "name": "KVNishit",
+  "role": "DevOps Engineer, IaC",
+  "location": "Chennai, India",
+
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 0.27, "top": 0.01, "size": 0.5 },
+    "background": 0.92,
+    "gamma": 1
+  },
+
+  "about": [
+    { "message": "IaC, module building on Bicep", "date": "now" },
+    { "message": "AI, Azure DevSecOps, Python", "date": "2026" },
+    { "message": "5 years", "date": "since 2021" },
+    { "message": "2025", "date": "2025" }
+  ],
+
+  "stack": [
+    { "name": "Azure", "icon": "cloud" },
+    { "name": "Azure DevOps", "icon": "pipeline" },
+    { "name": "Bicep", "icon": "braces" },
+    { "name": "Terraform", "icon": "terraform" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "Helm", "icon": "helm" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PowerShell", "icon": "terminal" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "KQL", "icon": "query" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Trivy", "icon": "trivy" },
+    { "name": "Copilot", "icon": "githubcopilot" }
+  ],
+
+  "projects": [
+    {
+      "repo": "PROMETHEUS-N/PARSELMOUTH",
+      "url": "https://github.com/PROMETHEUS-N/PARSELMOUTH",
+      "description": "",
+      "language": "",
+      "tags": []
+    },
+    {
+      "repo": "Kureti-Venkat-Nishit-Pvt/KNIGHT",
+      "url": "https://github.com/Kureti-Venkat-Nishit-Pvt/KNIGHT",
+      "description": "",
+      "language": "",
+      "tags": ["Terraform", "Terragrunt", "DevSecOps"]
+    },
+    {
+      "name": "Terraform",
+      "url": "https://github.com/Kureti-Venkat-Nishit-Pvt?tab=repositories&q=terraform",
+      "description": "Terraform modules and patterns for Azure infrastructure.",
+      "language": "HCL",
+      "tags": ["IaC", "Azure"]
+    },
+    {
+      "name": "Bicep & KQL",
+      "url": "https://github.com/Kureti-Venkat-Nishit-Pvt?tab=repositories&q=bicep",
+      "description": "Bicep modules for Azure, and KQL queries for monitoring and security.",
+      "language": "Bicep",
+      "tags": ["IaC", "KQL"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/k._.venkat._.nishit/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/Kureti-Venkat-Nishit-Pvt", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/venkat-nishit-kureti-/", "icon": "in" },
+    { "label": "Email", "url": "mailto:kureti.venkat.nishit@gmail.com", "icon": "mail" }
+  ]
+}
