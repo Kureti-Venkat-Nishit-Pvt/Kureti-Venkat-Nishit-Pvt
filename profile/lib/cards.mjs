@@ -13,7 +13,7 @@ export const HALF = 630;
 const LANG_COLORS = {
   HCL: '#844FBA', Bicep: '#519ABA', Python: '#3572A5', PowerShell: '#012456', Shell: '#89E051',
   Dockerfile: '#384D54', TypeScript: '#3178C6', JavaScript: '#F1E05A', Go: '#00ADD8', 'C#': '#178600',
-  Java: '#B07219', YAML: '#CB171E', Kusto: '#E1141A', KQL: '#E1141A', Jupyter: '#DA5B0B', 'Jupyter Notebook': '#DA5B0B',
+  Java: '#B07219', YAML: '#CB171E', Jupyter: '#DA5B0B', 'Jupyter Notebook': '#DA5B0B',
   Rust: '#DEA584', Ruby: '#701516', HTML: '#E34C26', CSS: '#663399', Makefile: '#427819',
 };
 

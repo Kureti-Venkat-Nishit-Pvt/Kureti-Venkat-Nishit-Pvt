@@ -2,7 +2,7 @@
 //   node profile/render.mjs
 import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { THEMES } from './lib/theme.mjs';
+import { themes } from './lib/theme.mjs';
 import { loadData } from './lib/data.mjs';
 import { faceGrid } from './lib/face.mjs';
 import * as cards from './lib/cards.mjs';
@@ -53,7 +53,7 @@ const jobs = [
 await mkdir(CARDS, { recursive: true });
 const written = new Set();
 for (const job of jobs) {
-  for (const theme of Object.values(THEMES)) {
+  for (const theme of themes(config.theme)) {
     const svg = await job.draw({ config, data, face, theme, ...job.extra });
     const file = `${job.id}-${theme.mode}.svg`;
     await writeFile(new URL(file, CARDS), svg);
